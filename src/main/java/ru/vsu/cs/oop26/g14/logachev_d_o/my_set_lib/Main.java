@@ -22,10 +22,10 @@ public class Main {
             catch (DateTimeParseException e) {
                 System.out.println("Неправильный формат. Надо вводить Часы:Минуты:Секунды");
             }
-            AlarmClock alarmClock = new AlarmClock(alarmTime);
-            Thread alarmThread = new Thread(alarmClock);
-            alarmThread.start();
-            scanner.close();
         }
+        AlarmClock alarmClock = new AlarmClock(alarmTime);
+        Thread alarmThread = new Thread(alarmClock);
+        alarmThread.start();
+        scanner.close();
     }
 }
